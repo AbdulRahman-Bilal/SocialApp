@@ -1,4 +1,4 @@
-import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import { createHashRouter, RouterProvider } from "react-router-dom";
 import "./App.css";
 import Layout from "./layout/Layout";
 import Home from "./pages/home/Home";
@@ -18,7 +18,7 @@ import FollowSuggestions from "./components/Follow/FollowSuggestions";
 
 let client = new QueryClient();
 
-const Router = createBrowserRouter([
+const Router = createHashRouter([
   {
     path: "",
     element: <Layout />,
